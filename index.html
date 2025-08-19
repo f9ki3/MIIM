@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIIM</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/twk_everett_bold/stylesheet.css" />
+    <style>
+      /* Logo hidden first */
+      #logo {
+        display: none;
+        opacity: 0;
+        transform: scale(0.9);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+      }
+
+      /* Visible state */
+      #logo.show {
+        display: inline-block;
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      /* First banner (logo banner) */
+      #banner1 {
+        width: 100%;
+        height: 300px;
+        transition: transform 0.4s ease, opacity 0.4s ease, height 0.4s ease;
+        transform-origin: top left; /* shrink toward logo */
+      }
+      #banner1.shrink {
+        transform: scale(0.2); /* shrink down */
+        opacity: 0;
+        height: 0; /* collapse height */
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Second banner */
+      #banner2 {
+        width: 100%;
+        transition: margin-top 0.4s ease;
+      }
+
+      body {
+        min-height: 200vh; /* demo scrolling */
+      }
+
+      /* Text color transition */
+      #spatial-text {
+        color: #d8d9d4; /* default */
+        transition: color 0.3s ease;
+      }
+      #spatial-text.scrolled {
+        color: black; /* when scrolled */
+      }
+
+      /* Message1 transition (smooth slide + fade) */
+      #message1 {
+        position: absolute;
+        top: 5%; /* start near middle */
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 3rem;
+        text-align: center;
+        opacity: 1;
+        transition: all 0.35s ease;
+      }
+
+      #message4 {
+        position: absolute;
+        top: 50%; /* start near middle */
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 4rem;
+        text-align: center;
+        opacity: 1;
+        transition: all 0.35s ease;
+      }
+
+      #message1.hide {
+        top: 20%; /* move up fast */
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sticky nav -->
+    <div
+      class="p-3 sticky-top d-flex justify-content-between align-items-center"
+    >
+      <div class="d-flex align-items-center">
+        <a href="/index.html">
+          <img
+            id="logo"
+            src="/uploads/logo.png"
+            style="width: 5rem; height: 1.5rem"
+            alt="Logo"
+            class="me-3"
+          />
+        </a>
+
+        <span id="spatial-text" class="font-1 fs-5">SPATIAL HARMONY</span>
+      </div>
+      <div class="d-flex gap-4">
+        <a
+          class="font-1 text-dark"
+          style="text-decoration: none"
+          href="/about.html"
+          >ABOUT</a
+        >
+        <a
+          class="font-1 text-dark"
+          style="text-decoration: none"
+          href="/object.html"
+          >OBJECT</a
+        >
+        <a class="font-1 text-dark" style="text-decoration: none" href=""
+          >CONTACT</a
+        >
+      </div>
+    </div>
+
+    <!-- First banner (logo image) -->
+    <div>
+      <img id="banner1" src="/uploads/logo.png" alt="banner" class="w-100" />
+    </div>
+
+    <!-- Second banner (main image with text) -->
+    <div style="position: relative; display: inline-block; width: 100%">
+      <h1 id="message1">Spatial Harmony in Every Details</h1>
+      <img id="banner2" src="/uploads/1.jpg" alt="banner" class="w-100" />
+    </div>
+
+    <div class="text-center mt-5">
+      <h1 style="font-size: 3rem; color: #b1aeac">
+        Furniture that shapes space—not just fills it.
+      </h1>
+      <h1 style="font-size: 3rem; color: #b1aeac">
+        Designed with integrity, built to last.
+      </h1>
+    </div>
+
+    <div class="d-flex p-5 justify-content-between">
+      <a class="font-1 text-dark" style="text-decoration: none" href=""
+        >EXPLORE MIIM</a
+      >
+      <a class="font-1 text-dark" style="text-decoration: none" href=""
+        >EXPLORE MIIM</a
+      >
+      <a class="font-1 text-dark" style="text-decoration: none" href=""
+        >EXPLORE MIIM</a
+      >
+    </div>
+
+    <div class="d-flex">
+      <img id="banner3" src="/uploads/2.jpg" alt="banner" class="w-75" />
+      <h6 class="font-1 text-dark" style="text-decoration: none" href="">
+        MIIM
+      </h6>
+    </div>
+
+    <div class="text-center mt-5 mb-5">
+      <h1 style="font-size: 3rem; color: #b1aeac">
+        Beyond Furniture - A Philosophy.
+      </h1>
+      <h1
+        style="font-size: 2rem; width: 80%; margin: 0 auto"
+        class="text-center pb-5"
+      >
+        At MIIM, we believe in 'Spatial Harmony'—the seamless integration of
+        design and function. Each piece is an expression of 'Irrational
+        Minimalism,' where craftsmanship, dimension, and intuition create
+        objects that feel as if they’ve always belonged in your space.
+      </h1>
+    </div>
+
+    <div class="d-flex p-5 justify-content-between">
+      <a class="font-1" style="text-decoration: none; color: #b1aeac" href=""
+        >LEARN MORE</a
+      >
+      <a class="font-1" style="text-decoration: none; color: #b1aeac" href=""
+        >LEARN MORE</a
+      >
+      <a class="font-1" style="text-decoration: none; color: #b1aeac" href=""
+        >LEARN MORE</a
+      >
+    </div>
+
+    <div class="row mt-5 text-center">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <h1 style="font-size: 3rem">Timeless Objects, Made to Last</h1>
+      <h6 style="color: #b1aeac" class="m-0 p-0">DISCOVER THE COLLECTION</h6>
+    </div>
+
+    <div
+      style="position: relative; display: inline-block; width: 100%"
+      class="mt-5 mb-5"
+    >
+      <h1 id="message4">Materials with Integrity</h1>
+      <img id="banner4" src="/uploads/4.png" alt="banner" class="w-100" />
+    </div>
+
+    <div class="text-center mt-5 mb-5">
+      <h1
+        style="font-size: 2rem; width: 80%; margin: 0 auto"
+        class="text-center pb-5"
+      >
+        We honor materials by using them in their purest form. Every MIIM piece
+        is hand-numbered and archived—because its story begins when it leaves
+        our workshop.
+      </h1>
+      <h6 style="color: #b1aeac" class="m-0 p-0">DISCOVER OUR PROCESS</h6>
+    </div>
+
+    <div
+      class="mb-5 d-flex justify-content-center align-items-center gap-2 p-5 font-1"
+      style="background-color: #efff03"
+    >
+      <p class="mb-0">
+        MIIM is about creating pieces that truly belong in your space. Want to
+        inquire about customization or collaborations?
+      </p>
+      <h6 class="m-0 p-0" style="color: #b1aeac; white-space: nowrap">
+        LET'S TALK.
+      </h6>
+    </div>
+
+    <div class="d-flex mb-5 p-5 justify-content-between" style="color: black">
+      <a class="font-1" style="text-decoration: none; color: black"
+        >Collectible Furniture</a
+      >
+      <a class="font-1" style="text-decoration: none; color: black"
+        >Design in Amsterdam</a
+      >
+      <a class="font-1" style="text-decoration: none; color: black"
+        >info@MIIM.com</a
+      >
+      <a class="font-1" style="text-decoration: none; color: black"
+        >©MIIM 2025</a
+      >
+    </div>
+
+    <style>
+      .video-card {
+        position: relative; /* ✅ makes video align to this container */
+        width: 100%;
+        overflow: hidden;
+      }
+
+      .video-card img,
+      .video-card video {
+        width: 100%;
+        height: auto; /* ✅ keeps aspect ratio same as image */
+        display: block;
+        transition: opacity 0.4s ease;
+      }
+
+      .video-card video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%; /* ✅ ensures video fully covers img */
+        width: 100%;
+        opacity: 0;
+        pointer-events: none;
+        object-fit: cover; /* ✅ keeps video filling same way as img */
+      }
+
+      .video-card:hover video {
+        opacity: 1;
+        pointer-events: auto;
+      }
+    </style>
+
+    <script>
+      // Start video only on hover
+      document.querySelectorAll(".video-card").forEach((card) => {
+        const video = card.querySelector("video");
+        card.addEventListener("mouseenter", () => video.play());
+        card.addEventListener("mouseleave", () => {
+          video.pause();
+          video.currentTime = 0; // reset to beginning
+        });
+      });
+    </script>
+
+    <script>
+      const logo = document.getElementById("logo");
+      const banner1 = document.getElementById("banner1");
+      const banner2 = document.getElementById("banner2");
+      const spatialText = document.getElementById("spatial-text");
+      const message1 = document.getElementById("message1");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          banner1.classList.add("shrink");
+          banner2.style.marginTop = "0"; // move banner2 up
+          message1.classList.add("hide"); // slide up + fade
+          spatialText.classList.add("scrolled");
+
+          // show logo with fade in
+          if (!logo.classList.contains("show")) {
+            logo.style.display = "inline-block";
+            requestAnimationFrame(() => logo.classList.add("show"));
+          }
+        } else {
+          banner1.classList.remove("shrink");
+          banner2.style.marginTop = "20px"; // reset spacing
+          message1.classList.remove("hide"); // reset position
+          spatialText.classList.remove("scrolled");
+
+          // fade out logo then hide
+          logo.classList.remove("show");
+          setTimeout(() => {
+            if (!logo.classList.contains("show")) {
+              logo.style.display = "none";
+            }
+          }, 300);
+        }
+      });
+    </script>
+
+    <footer class="fixed-bottom" style="background-color: #efff03">
+      <p class="text-center p-3 font-1 mb-0">DISCOVER THE COLLECTION</p>
+    </footer>
+  </body>
+</html>

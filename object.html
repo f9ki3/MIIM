@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morph Banner</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/twk_everett_bold/stylesheet.css" />
+    <style>
+      /* Logo hidden first */
+      #logo {
+        display: none;
+        opacity: 0;
+        transform: scale(0.9);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      /* Visible state */
+      #logo.show {
+        display: inline-block;
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      /* Banner transitions */
+      #banner1 {
+        width: 100%;
+        height: 300px;
+        transition: transform 0.8s ease, opacity 0.8s ease;
+        transform-origin: top left; /* shrink toward logo */
+      }
+      #banner1.shrink {
+        transform: scale(0.2); /* shrink down */
+        opacity: 0;
+      }
+
+      body {
+        min-height: 200vh; /* demo scrolling */
+      }
+
+      /* Text color transition */
+      #spatial-text {
+        color: #d8d9d4; /* default */
+        transition: color 0.6s ease;
+      }
+      #spatial-text.scrolled {
+        color: black; /* when scrolled */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sticky nav -->
+    <div
+      class="p-3 sticky-top d-flex justify-content-between align-items-center"
+    >
+      <div class="d-flex align-items-center">
+        <a href="/index.html">
+          <img
+            id="logo"
+            src="/uploads/logo.png"
+            style="width: 5rem; height: 1.5rem"
+            alt="Logo"
+            class="me-3"
+          />
+        </a>
+        <span id="spatial-text" class="font-1 fs-5">SPATIAL HARMONY</span>
+      </div>
+      <div class="d-flex gap-4">
+        <a
+          class="font-1 text-dark"
+          style="text-decoration: none"
+          href="/index.html"
+          >ABOUT</a
+        >
+        <a
+          class="font-1 text-dark"
+          style="text-decoration: none"
+          href="/object.html"
+          >OBJECT</a
+        >
+        <a class="font-1 text-dark" style="text-decoration: none" href=""
+          >CONTACTS</a
+        >
+      </div>
+    </div>
+
+    <!-- Large banner -->
+    <div>
+      <img id="banner1" src="/uploads/logo.png" alt="banner" class="w-100" />
+    </div>
+
+    <div class="row mt-5 text-center">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 text-center">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+    </div>
+
+    <h1
+      style="
+        font-size: 3rem;
+        color: black;
+        width: 80%;
+        margin: 100px auto;
+        text-align: center;
+      "
+    >
+      We don't follow trends. MIIM pieces are designed to
+      <span style="color: #b1aeac">feel familiar</span> from the moment they
+      enter your space — and remain
+      <span style="color: #b1aeac">relevant forever.</span>
+    </h1>
+
+    <div class="row mt-5 text-center">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 text-center">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="video-card position-relative">
+          <img src="/uploads/1.jpg" alt="" class="img-fluid" />
+          <video class="video-fluid" muted loop>
+            <source src="/uploads/3d model.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <h6 class="font-1 mt-3 text-dark">MIIM</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+          <h6 style="color: #b1aeac" class="m-0 p-0">SPECIFICATION</h6>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="mb-5 d-flex justify-content-center align-items-center gap-2 p-5 font-1"
+      style="background-color: #efff03; margin-top: 100px"
+    >
+      <p style="font-size: 2rem" class="mb-0">Subscribe to Newsletter</p>
+    </div>
+
+    <div class="d-flex mb-5 p-5 justify-content-between" style="color: black">
+      <a class="font-1" style="text-decoration: none; color: black"
+        >Collectible Furniture</a
+      >
+      <a class="font-1" style="text-decoration: none; color: black"
+        >Design in Amsterdam</a
+      >
+      <a class="font-1" style="text-decoration: none; color: black"
+        >info@MIIM.com</a
+      >
+      <a class="font-1" style="text-decoration: none; color: black"
+        >©MIIM 2025</a
+      >
+    </div>
+
+    <style>
+      .video-card {
+        position: relative; /* ✅ makes video align to this container */
+        width: 100%;
+        overflow: hidden;
+      }
+
+      .video-card img,
+      .video-card video {
+        width: 100%;
+        height: auto; /* ✅ keeps aspect ratio same as image */
+        display: block;
+        transition: opacity 0.4s ease;
+      }
+
+      .video-card video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%; /* ✅ ensures video fully covers img */
+        width: 100%;
+        opacity: 0;
+        pointer-events: none;
+        object-fit: cover; /* ✅ keeps video filling same way as img */
+      }
+
+      .video-card:hover video {
+        opacity: 1;
+        pointer-events: auto;
+      }
+    </style>
+
+    <script>
+      // Start video only on hover
+      document.querySelectorAll(".video-card").forEach((card) => {
+        const video = card.querySelector("video");
+        card.addEventListener("mouseenter", () => video.play());
+        card.addEventListener("mouseleave", () => {
+          video.pause();
+          video.currentTime = 0; // reset to beginning
+        });
+      });
+    </script>
+    <script>
+      const logo = document.getElementById("logo");
+      const banner = document.getElementById("banner1");
+      const spatialText = document.getElementById("spatial-text");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          banner.classList.add("shrink");
+          spatialText.classList.add("scrolled"); // turn black
+
+          // show logo with fade in
+          if (!logo.classList.contains("show")) {
+            logo.style.display = "inline-block";
+            requestAnimationFrame(() => logo.classList.add("show"));
+          }
+        } else {
+          banner.classList.remove("shrink");
+          spatialText.classList.remove("scrolled"); // back to #d8d9d4
+
+          // fade out logo then hide
+          logo.classList.remove("show");
+          setTimeout(() => {
+            if (!logo.classList.contains("show")) {
+              logo.style.display = "none";
+            }
+          }, 600);
+        }
+      });
+    </script>
+
+    <footer class="fixed-bottom" style="background-color: #efff03">
+      <p class="text-center p-3 font-1 mb-0">LEARN MORE</p>
+    </footer>
+  </body>
+</html>
